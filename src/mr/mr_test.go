@@ -2,6 +2,7 @@ package mr
 
 import (
 	//"log"
+	"fmt"
 	"testing"
 	//"time"
 )
@@ -15,6 +16,8 @@ func TestWc(t *testing.T) {
 	})
 	app := "../../mrapps/wc.so"
 	files := findFilesPre("../main", "pg*txt", "..")
+	// TODO 为什么没有打印日志？
+	fmt.Println("hello")
 	mkCorrectOutput(files, app, "mr-wc-correct.txt")
 	runMR(files, app, 3)
 	mergeOutput("mr-wc-all.txt")

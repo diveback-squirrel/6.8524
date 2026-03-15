@@ -1,2 +1,4 @@
 pkg/
 *-handin.tar.gz
+.claude/config.json
+.claude/settings.local.json

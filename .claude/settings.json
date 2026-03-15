@@ -1,0 +1,11 @@
+{
+  "model": "claude-sonnet-4-6",
+  "permissions": {
+    "allow": [
+      "Bash(go test *)",
+      "Bash(go build *)",
+      "Bash(make *)",
+      "Bash(cd src && *)"
+    ]
+  }
+}
